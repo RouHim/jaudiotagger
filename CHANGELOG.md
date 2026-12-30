@@ -1,3 +1,5 @@
+## [2.0.45](https://github.com/RouHim/jaudiotagger/compare/2.0.44...2.0.45) (2026-12-30)
+
 ## [2.0.44](https://github.com/RouHim/jaudiotagger/compare/2.0.43...2.0.44) (2026-12-18)
 
 ## [2.0.43](https://github.com/RouHim/jaudiotagger/compare/2.0.42...2.0.43) (2026-12-15)
